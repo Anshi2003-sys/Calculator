@@ -1,0 +1,125 @@
+body{
+    margin:0;
+    background-color:rgb(148, 141, 141);
+    padding:0;
+}
+.content{
+    position: absolute;
+    height:560px;
+    width:470px;
+    display: flex;
+    top:70px;
+    left:350px;
+    background-color: rgb(88, 92, 92);
+    border-radius: 20px;
+    
+}
+.XorO {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.XorO p {
+  position: absolute;
+  font-size: 120px;
+  color: rgba(10, 10, 14, 0.1);
+  user-select: none;
+  margin: 0;
+  text-shadow: 0 0 30px rgb(222, 247, 229);
+}
+
+.x1 { top: 5%; left: 10%; }
+.x2 { top: 20%; left: 80%; }
+.x3 { top: 60%; left: 5%; }
+.x4 { top: 65%; left: 70%; }
+.x5 { top: 55%; transform: rotate(-30deg);left: 20%;}
+
+.o1 { top: 10%; left: 60%; }
+.o2 { top: 40%; left: 30%; }
+.o3 { top: 75%;left: 50%; }
+.o4 { top: 70%; left: 90%; }
+.container{
+    position: absolute;
+    height: 550px;
+    width:450px;
+    display: flex;
+    justify-content: center;
+    top:5px;
+    left:10px;
+    background-color: rgba(30, 30, 39, 0.667);
+    border-radius: 20px;
+}
+.display{
+    position: absolute;
+    height: 70px;
+    width: 350px;
+    top: 40px;
+    border-radius: 20px;
+    background-color: rgb(178, 196, 214);
+    box-shadow: 0 0 30px rgb(154, 151, 151);
+    display: flex;
+    align-items: center;     
+    justify-content: flex-end; 
+    padding: 0 15px;
+    font-size: 28px;
+    font-family: monospace;
+    color: black;
+    overflow: hidden;
+}
+
+.button{
+    position: absolute;
+    height: 30px;
+    width:30px;
+    display: flex;
+    grid-template-columns: repeat(4, 1fr);
+    top:200px;
+    left:30px;
+}
+.button p:hover{
+    background-color: rgb(78, 76, 76);
+    color:white;
+    
+}
+
+.button p{
+    background-color: white;
+    border-radius: 20px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 0 5px #aaa;
+    text-decoration: none;
+    
+}
+
+
+.button .b9{position: absolute;top:0px;left:220px;height:60px;width:60px;border-radius:20px;background-color: white;}
+.button .b8{position: absolute;left:130px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b7{position: absolute;left:30px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b6{position: absolute;top:80px;left:220px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b5{position: absolute;top:80px;left:130px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b4{position: absolute;top:80px;left:30px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b3{position: absolute;top:160px;left:220px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b2{position: absolute;top:160px;left:130px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b1{position: absolute;top:160px;left:30px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b0{position: absolute;top:240px;left:30px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b11{position: absolute;top:240px;left:130px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b12{position: absolute;top:240px;left:220px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b13{position: absolute;top:0px;left:320px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b14{position: absolute;top:80px;left:320px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b15{position: absolute;top:160px;left:320px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b16{position: absolute;top:240px;left:320px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b17{position: absolute;top:-70px;left:30px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b18{position: absolute;top:-70px;left:130px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b19{position: absolute;top:-70px;left:320px;height:60px;width:60px;border-radius:20px;background-color:white;}
+.button .b20{position: absolute;top:-70px;left:220px;height:60px;width:60px;border-radius:20px;background-color:white;}
+
